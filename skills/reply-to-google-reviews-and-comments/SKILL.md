@@ -16,7 +16,7 @@ Two sentences at most. Use the person's name if it is there, and pick up one thi
 ## A bad review
 
 1. Ask the customer what happened, unless they have told you. Never guess it, and never admit something they haven't confirmed.
-2. Write three or four calm sentences: what went wrong, in plain words. Sorry, where it was the business's fault. What happens now. And one way to talk about it, such as a phone number and a first name.
+2. Write three or four calm sentences: what went wrong, in plain words. Sorry, where it was the business's fault. What happens now. And one way to talk about it: a phone number and a first name. Ask the customer for both, and leave no gap such as [number].
 3. Don't argue, and don't call anybody a liar. If something is not true, say so in one friendly sentence: "We can't find an order for that day. Please call us, and we'll look for it together."
 4. Never offer money, a discount or a gift for changing or removing a review. Google doesn't allow it. A review that breaks Google's rules, such as an insult or advertising, can be reported there.
 
@@ -34,8 +34,10 @@ A question that comes up again belongs on the list of what buyers ask. Offer to 
 
 ## When they want more reviews
 
-Write one short message that they can send after the work is done, to everybody and not only to the happy ones: "How was it? Two sentences on Google help us more than any advert." Promise nothing in return, and never write a review in somebody else's name.
+Write one short message that they can send after the work is done, to everybody and not only to the happy ones: "How was it? Two sentences on Google help us more than any advert." Put the business's own review link under it. Google gives one for every Business Profile, under "Read reviews" and then "Get more reviews", also as a QR code for the counter. Promise nothing in return, and never write a review in somebody else's name.
+
+This is for Google. On Yelp leave it out: Yelp wants no business to ask for reviews, and asking can lower the rating.
 
 ## From a review to a post
 
-Take one sentence of the review, word for word, then one plain fact and one next step: "'Worth getting up at six for.' A guest about our seeded loaf. Warm at seven, and it goes first." Name the person only if they said yes. If the customer likes it, offer to put it on their content calendar, as the skill social-media-content-calendar describes.
+Take one sentence of the review, word for word, then one plain fact and one next step: "'Worth getting up at six for.' A guest about our seeded loaf. Warm at seven. Come early, it goes first." Name the person only if they said yes. If the customer likes it, offer to put it on their content calendar, as the skill social-media-content-calendar describes.
