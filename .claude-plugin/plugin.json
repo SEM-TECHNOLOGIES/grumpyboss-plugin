@@ -1,8 +1,8 @@
 {
   "name": "grumpyboss",
   "displayName": "GrumpyBoss - Social Media Planner",
-  "version": "1.0.5",
-  "description": "Social media planner and content calendar for small businesses. Claude reads your website, finds post ideas in the questions your buyers ask, makes a content plan for your week or month and writes Instagram posts, Facebook posts, LinkedIn posts, captions and funny ads. Schedule social media posts from the chat: you approve each one, and GrumpyBoss publishes on the channels you connect. See what did well and what to post next. Small business marketing without hiring a social media manager.",
+  "version": "1.0.6",
+  "description": "Social media calendar and planner for small businesses. Claude reads your website, finds post ideas in the questions your buyers ask, makes a content plan, fills your content calendar and writes Instagram posts, Facebook posts, LinkedIn posts, captions and funny ads. Schedule social media posts from the chat: you approve each one, and GrumpyBoss publishes on the channels you connect. See what did well and what to post next. Small business marketing without hiring a social media manager.",
   "author": {
     "name": "SEM Technologies LLC",
     "url": "https://grumpyboss.ai/"
@@ -19,11 +19,13 @@
     "schedule posts",
     "social media posts",
     "social media strategy",
+    "social media calendar",
     "content calendar",
     "content plan",
     "post ideas",
     "captions",
     "instagram captions",
+    "hashtags",
     "funny ads",
     "small business",
     "small business marketing",

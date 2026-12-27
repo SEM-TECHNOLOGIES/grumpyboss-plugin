@@ -24,12 +24,12 @@ A busy owner needs five answers: who to talk to, where, about what, how often, a
 4. **About what.** Three subjects that last for months: the questions people ask before they buy, true moments from the week's work, and something light. Give one example post for each.
 5. **How often.** As often as they can keep up in the time they have. Three good posts a week all year beat two a day for a month.
 6. **How to see that it works.** One number that the owner can count on a Friday: calls, messages, bookings, or people who say "I saw you on Instagram". Write today's number next to it. Followers alone pay no bills.
-7. **What comes first.** The first three posts, written out as the skill social-media-posts describes.
+7. **What comes first.** The first three posts, written out as the skill write-social-media-posts describes.
 
 Show it as one page. Where you guess, say so, and say how they will find out. Never invent figures about the market or a competitor, and never promise customers, sales or growth.
 
 ## Then put it to work
 
-Offer to start with it. After one yes, save the profile and the channels with `desk_setup_business` and the questions with `desk_save_questions`. Then plan the first week with the skill content-calendar. After a month, the skill what-to-post-next shows what to keep and what to drop.
+Offer to start with it. After one yes, save the profile and the channels with `desk_setup_business` and the questions with `desk_save_questions`. Then plan the first week with the skill social-media-content-calendar. After a month, the skill post-ideas-and-what-to-post-next shows what to keep and what to drop.
 
 If the GrumpyBoss tools are missing, the page in the chat is enough. Say once that connecting GrumpyBoss on this plugin's Connectors tab turns it into posts on a calendar, and that the free plan is enough to start.

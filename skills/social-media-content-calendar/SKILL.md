@@ -1,17 +1,17 @@
 ---
-name: content-calendar
-description: Plan a week or a month of social media posts for a small business and save them as drafts on its content calendar. Use when someone asks for post ideas, a content plan, a content calendar, a posting schedule or posts for the coming days or weeks.
+name: social-media-content-calendar
+description: Plan a week or a month of social media posts for a small business and save them as drafts on its content calendar. Use when someone asks for a content plan, a content calendar, a social media calendar, a posting schedule or posts for the coming days or weeks.
 ---
 
 # Plan the content calendar
 
-1. Call `desk_business`. It holds the business, its channels and `room`, the number of posts that still fit on the desk. Never plan more than that. If no business is saved, use the skill small-business-social-media first.
+1. Call `desk_business`. It holds the business, its channels and `room`, the number of posts that still fit on the desk. Never plan more than that. If no business is saved, use the skill small-business-social-media-marketing first.
 2. Call `desk_overview` for what is planned already and `desk_questions` for what buyers ask and which posts did better than usual. If the time of a draft has passed, ask first whether it was posted. Don't plan the same subject twice in one week.
 3. Choose the posts. Without other wishes, plan five for the next seven days on the channels in the profile. A calendar that a busy owner keeps up beats a full one.
    - Three or more answer a question that buyers ask. Start with the questions that have no post.
    - One shows something true from this week: a finished job, a new product, a free table on Thursday. Ask the customer for it. Never invent it.
    - One may be light, such as a joke or a look behind the counter.
-4. Write each post as the skill social-media-posts describes. Every post gets its own first line, and no text appears on two channels unchanged.
+4. Write each post as the skill write-social-media-posts describes. Every post gets its own first line, and no text appears on two channels unchanged.
 5. Give each post a time when its buyers have a moment, with a few hours between two posts on one channel. Use the customer's own time zone, and ask for it if you don't know it. `plannedAt` needs seconds and the UTC offset, such as 2027-02-01T09:00:00-05:00. Never call an hour "the best time" without the customer's own numbers.
 6. Show the plan before you save it: day and time, channel, the whole caption and what the picture should show. Ask for one yes for all of it.
 7. Save with `desk_save_drafts`, up to 20 at a time, each with a new short `id` and, where it fits, the question's id in `answers`. A public link to the customer's own picture or film goes into `mediaUrl`. Plan a Reel or a video only if they have a film or want to make one.

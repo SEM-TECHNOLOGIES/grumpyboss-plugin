@@ -1,5 +1,5 @@
 ---
-name: social-media-posts
+name: write-social-media-posts
 description: Write or improve one social media post or caption for a small business on Instagram, Facebook, LinkedIn, YouTube, X, Threads or TikTok. Use when someone wants a post about something they sell or did, a caption for one of these channels, or a draft made shorter, clearer or funnier.
 ---
 
@@ -21,7 +21,7 @@ Know three things first: what is true, who should care, and what they should do 
 
 | Channel | Good to know |
 | --- | --- |
-| Instagram | Needs a picture or film. A link in the caption usually can't be tapped, so give the next step in words. Three to five fitting hashtags are enough. The skill instagram-captions has more. |
+| Instagram | Needs a picture or film. A link in the caption usually can't be tapped, so give the next step in words. Three to five fitting hashtags are enough. The skill instagram-captions-and-hashtags has more. |
 | Facebook | Two or three short lines. Leave web addresses out, also in the first comment: few people see posts with a link there. Put the address on the picture, and ask people to write, call or come by. |
 | LinkedIn | Something learned, decided or built, told by a person. |
 | X | Up to 280 characters and one thought. |

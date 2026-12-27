@@ -1,5 +1,5 @@
 ---
-name: instagram-captions
+name: instagram-captions-and-hashtags
 description: Write the Instagram caption for a small business's photo, carousel, Reel or Story, with a first line that gets read, one next step and a few fitting hashtags. Use when someone shares a picture or film for Instagram, or asks for an Instagram caption, hashtags or a better first line.
 ---
 
