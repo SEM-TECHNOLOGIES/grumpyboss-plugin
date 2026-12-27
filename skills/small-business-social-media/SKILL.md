@@ -1,6 +1,6 @@
 ---
-name: start-from-my-website
-description: Put a small business on its GrumpyBoss desk from its website or social page, with its profile, the questions its buyers ask and a first week of posts. Use on the first visit, when no business is saved yet, or when the business, its website or its channels have changed.
+name: small-business-social-media
+description: Start social media for a small business from its website or social page, with its profile, the questions its buyers ask and a first week of posts on its GrumpyBoss desk. Use on the first visit, when no business is saved yet, or when the business, its website or its channels have changed.
 ---
 
 # Start from the website

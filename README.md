@@ -1,6 +1,6 @@
 # GrumpyBoss - Social Media Planner
 
-Social media for a small business, done with Claude. Give it your website. Claude reads it, finds the questions people ask before they buy, writes posts that answer them and puts them on your content calendar as drafts. You read every draft and decide what goes out.
+Social media for a small business, done with Claude. Give it your website. Claude reads it, finds the questions people ask before they buy, writes posts that answer them and puts them on your content calendar as drafts. You read every draft and decide what goes out. What you approve goes out at its time, on the channels you connect.
 
 A made-up bakery's week, the way Claude puts it on the calendar:
 
@@ -19,6 +19,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 ## Try it
 
 - "Read my website and plan my first week of social media posts."
+- "Schedule this post for Friday at 9 am."
 - "Write ten funny ads for my bakery."
 - "Make this caption shorter and clearer for Instagram."
 - "Which of my posts did best, and what should I post next?"
@@ -27,9 +28,12 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 
 | Skill | What it does |
 | --- | --- |
-| start-from-my-website | Reads your website and fills in your business, your buyers' questions and a first week of posts |
+| small-business-social-media | Reads your website and fills in your business, your buyers' questions and a first week of posts |
+| social-media-strategy | Fits your strategy on one page: who buys, which channels, what to post, how often |
 | content-calendar | Plans a week or a month of posts and saves them as drafts |
+| social-media-scheduler | Gives a post its day and time, moves it, and shows what goes out next |
 | social-media-posts | Writes or improves one post or caption for the channel it is meant for |
+| instagram-captions | Writes the caption, the hashtags and the first line for your photo or Reel |
 | what-to-post-next | Reads how your posts did and suggests the next ones |
 | funny-ads | Writes ten short, funny ads with captions, from your website or one sentence |
 
