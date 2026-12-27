@@ -5,7 +5,7 @@ description: Write or improve one social media post or caption for a small busin
 
 # Write one post well
 
-Know three things first: what is true, who should care, and what they should do next. Take the facts from the customer, their website or `desk_business`. Ask once, in one message, for what is missing.
+Know three things first: what is true, who should care, and what they should do next. Take the facts from the customer, their website or `desk_business`. Ask once, in one message, for what is missing. If they name no channel, take the one they use most and say which.
 
 ## Write it
 
@@ -14,7 +14,7 @@ Know three things first: what is true, who should care, and what they should do 
 - **One idea per post.** A second idea is a second post.
 - **Something only this business can say.** A name, a price, a day, a street, a small true detail. If a competitor could post the same text, start again.
 - **One next step, never two,** and the easiest one: call, write, come by or book. Promise a quick answer only where somebody gives one.
-- Write in the customer's language, the way they talk, in short sentences.
+- Write in the language the business uses with its buyers. It can be another one than the language of this chat. Write the way they talk, in short sentences.
 - A joke laughs at the problem or at the business, never at the customer. A plain fact follows it.
 
 ## Make it fit the channel

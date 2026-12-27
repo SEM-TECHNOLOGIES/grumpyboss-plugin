@@ -23,6 +23,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 - "Give me ten post ideas for my flower shop."
 - "Write ten funny ads for my bakery."
 - "Make this caption shorter and clearer for Instagram."
+- "What do I answer to this Google review?"
 - "Which of my posts did best, and what should I post next?"
 
 ## What is inside
@@ -37,10 +38,11 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 | instagram-captions-and-hashtags | Writes the caption, the hashtags and the first line for your photo or Reel |
 | post-ideas-and-what-to-post-next | Gives you ideas for posts, reads how yours did and suggests the next ones |
 | funny-ads-for-small-business | Writes ten short, funny ads with captions, from your website or one sentence |
+| reply-to-google-reviews-and-comments | Writes your answer to a review or a comment, also to an angry one, and turns a good review into a post |
 
 The plugin also brings the GrumpyBoss connector, which keeps your posts on a calendar. You connect it on the plugin's Connectors tab. GrumpyBoss is our own service. It has a free plan, and the bigger ones are on [the pricing page](https://grumpyboss.ai/pricing/?utm_source=claude).
 
-You can write posts and ads in the chat without connecting anything. Claude then mentions the calendar once at most.
+You can write posts, ads and answers to reviews in the chat without connecting anything. Claude then mentions the calendar once at most.
 
 ## What Claude can and can't do on your desk
 
