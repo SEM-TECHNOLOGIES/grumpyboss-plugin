@@ -1,6 +1,6 @@
 ---
 name: funny-ads
-description: Write ten short, funny ads for a small business from its website or one sentence about it, each with a two-line joke and a caption that is ready to post. Use when someone wants ad ideas, a funny post, a slogan or something that makes people smile and still sells.
+description: Write ten short, funny ads for a small business from its website or one sentence about it, each with a two-line joke and a caption that is ready to post. Use when someone wants ad ideas, a funny post, a funny slogan or something that makes people smile and still sells.
 ---
 
 # Ten funny ads

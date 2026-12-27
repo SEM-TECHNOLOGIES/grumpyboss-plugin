@@ -1,6 +1,6 @@
 ---
 name: content-calendar
-description: Plan a week or a month of social media posts for a small business and save them as drafts on its content calendar. Use when someone asks for a content plan, a content calendar, a posting schedule or posts for the coming days or weeks.
+description: Plan a week or a month of social media posts for a small business and save them as drafts on its content calendar. Use when someone asks for post ideas, a content plan, a content calendar, a posting schedule or posts for the coming days or weeks.
 ---
 
 # Plan the content calendar
