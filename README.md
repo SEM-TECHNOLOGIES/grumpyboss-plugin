@@ -2,9 +2,19 @@
 
 Social media for a small business, done with Claude. Give it your website. Claude reads it, finds the questions people ask before they buy, writes posts that answer them and puts them on your content calendar as drafts. You read every draft and decide what goes out.
 
-![A made-up bakery's week of drafts on the GrumpyBoss calendar](calendar.png)
+A made-up bakery's week, the way Claude puts it on the calendar:
 
-*A made-up bakery's week. Claude writes the posts and gives them a day and a time. On the desk you add your own photo, or GrumpyBoss sets the words of the post on a plain picture like these.*
+| When | Channel | Post |
+| --- | --- | --- |
+| Mon 8:30 AM | Instagram | Out at seven. The seeded loaf goes first, so come early. |
+| Tue 12 PM | Facebook | Without gluten? On Tuesdays: almond cake and two kinds of bread. |
+| Wed 5:30 PM | Instagram | Two crumbs left. No witnesses. The lemon tart is back tomorrow at eight. |
+| Thu 9 AM | Instagram | A cake for Saturday? Order today until 5 pm. |
+| Thu 4 PM | LinkedIn | We hired a second baker. For six years I did the four o'clock shift alone. |
+| Fri 3 PM | Instagram | Dogs are welcome. They know it. |
+| Sat 8 AM | Facebook | Saturday is bun day. Warm from eight until they are gone. |
+
+On the desk you add your own photo to a post, or GrumpyBoss sets its words on a plain picture.
 
 ## Try it
 
