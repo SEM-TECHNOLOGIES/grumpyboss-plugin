@@ -15,9 +15,9 @@ description: Plan a week or a month of social media posts for a small business a
 5. Give each post a time when its buyers have a moment, with a few hours between two posts on one channel. Use the customer's own time zone, and ask for it if you don't know it. `plannedAt` needs seconds and the UTC offset, such as 2027-02-01T09:00:00-05:00. Never call an hour "the best time" without the customer's own numbers.
 6. Show the plan before you save it: day and time, channel, the whole caption and what the picture should show. Ask for one yes for all of it.
 7. Save with `desk_save_drafts`, up to 20 at a time, each with a new short `id` and, where it fits, the question's id in `answers`. A public link to the customer's own picture or film goes into `mediaUrl`. Plan a Reel or a video only if they have a film or want to make one.
-8. Close in two or three sentences: what is saved, where to read and approve it, and which pictures are missing. The desk can make those from the customer's website, photos or words. When the answer to `desk_save_drafts` has a link for that, pass it on.
+8. Close in two or three sentences: what is saved, where to read it and what comes next. The answer to `desk_save_drafts` shows how the posts go out: either the customer posts them by hand and their own calendar can remind them, or they approve them on the desk and GrumpyBoss posts. Tell them what a post still needs. If pictures are missing, the desk can make them from the customer's website, photos or words. Pass on the link for that.
 
-Nothing goes out until the customer decides on their desk, and you can't approve for them. If `desk_business` names channels where GrumpyBoss posts by itself, one approval is enough there. Everywhere else they post it themselves, and you record the link with `desk_mark_posted`.
+Nothing goes out until the customer decides, and you can't approve for them. If `desk_business` names channels where GrumpyBoss posts by itself, one approval on the desk is enough there. Everywhere else they post it themselves, and you record the link with `desk_mark_posted`.
 
 To move or change a planned post, use `desk_update_draft` with its `id` and `revision` from `desk_overview`. If it was changed in the meantime, read it again and keep the customer's newer words.
 

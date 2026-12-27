@@ -5,7 +5,7 @@ description: Read how a small business's social media posts did and choose what 
 
 # Learn from what went out
 
-1. If the customer gives a link or numbers, record them first with `desk_mark_posted`: the post's own link and only the counts they named. Leave out the others. Unknown is not zero.
+1. If the customer gives a link or numbers, record them first with `desk_mark_posted`: the post's own link, the day it went out in `postedAt`, and only the counts they named. Leave out the others. Unknown is not zero. A post that isn't on the desk is saved first with `desk_save_drafts`, in its own words and without a time. Ask in one message for what is missing, such as the link or the text.
 2. Call `desk_questions`. It compares each post with the usual post on the same channel, says when it is too early to tell, and puts the best question to answer next first. `desk_overview` has the link and the numbers of each post. If nothing has gone out yet, there is nothing to compare. Say so in half a sentence and go on with the skill content-calendar.
 3. Say in two or three sentences what did better than usual, what was quieter and what you would do next. Speak plainly: "Your post about gluten got twice the usual views."
    - Compare only within one channel. A view on YouTube and a view on Instagram are not the same thing.

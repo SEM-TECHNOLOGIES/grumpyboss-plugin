@@ -33,7 +33,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 | what-to-post-next | Reads how your posts did and suggests the next ones |
 | funny-ads | Writes ten short, funny ads with captions, from your website or one sentence |
 
-The plugin also brings the GrumpyBoss connector, which keeps your posts on a calendar. You connect it on the plugin's Connectors tab. GrumpyBoss is our own service. It has a free plan, and the bigger ones are on [the pricing page](https://grumpyboss.ai/pricing/).
+The plugin also brings the GrumpyBoss connector, which keeps your posts on a calendar. You connect it on the plugin's Connectors tab. GrumpyBoss is our own service. It has a free plan, and the bigger ones are on [the pricing page](https://grumpyboss.ai/pricing/?utm_source=claude).
 
 You can write posts and ads in the chat without connecting anything. Claude then mentions the calendar once at most.
 
@@ -45,7 +45,7 @@ Claude can't publish, approve or book a post, send messages, spend money, change
 
 ## Your data
 
-The plugin is text only. Nothing in it runs on your computer. Once you connect GrumpyBoss, what Claude saves for you goes to your account on [GrumpyBoss.ai](https://grumpyboss.ai/): your business profile, your buyers' questions, drafts, times, links to pictures and the numbers you give. You can disconnect Claude in your GrumpyBoss account at any time.
+The plugin is text only. Nothing in it runs on your computer. Once you connect GrumpyBoss, what Claude saves for you goes to your account on [GrumpyBoss.ai](https://grumpyboss.ai/?utm_source=claude): your business profile, your buyers' questions, drafts, times, links to pictures and the numbers you give. You can disconnect Claude in your GrumpyBoss account at any time.
 
 - [Privacy policy](https://grumpyboss.ai/privacy/)
 - [Terms](https://grumpyboss.ai/terms/)

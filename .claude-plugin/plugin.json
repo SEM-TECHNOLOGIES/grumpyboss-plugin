@@ -1,8 +1,8 @@
 {
   "name": "grumpyboss",
   "displayName": "GrumpyBoss - Social Media Planner",
-  "version": "1.0.3",
-  "description": "Social media planner for small businesses. Claude reads your website, finds post ideas, writes captions and funny ads for Instagram, Facebook, LinkedIn, YouTube and X, and saves them as drafts on your content calendar. You see which posts did well, and you decide what goes out.",
+  "version": "1.0.4",
+  "description": "Social media planner and content calendar for small businesses. Claude reads your website, finds post ideas in the questions your buyers ask, and writes social media posts: Instagram posts, Facebook posts, LinkedIn posts, Instagram captions and funny ads. It makes a content plan for your week or month and saves every post as a draft on your calendar. You see which posts did well and what to post next, and you decide what goes out.",
   "author": {
     "name": "SEM Technologies LLC",
     "url": "https://grumpyboss.ai/"
