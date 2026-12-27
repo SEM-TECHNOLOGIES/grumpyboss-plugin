@@ -5,7 +5,7 @@ description: Plan a week or a month of social media posts for a small business a
 
 # Plan the content calendar
 
-1. Call `desk_business`. It holds the business, its channels and `room`, the number of posts that still fit on the desk. Never plan more than that. If no business is saved, use the skill set-up-my-business first.
+1. Call `desk_business`. It holds the business, its channels and `room`, the number of posts that still fit on the desk. Never plan more than that. If no business is saved, use the skill start-from-my-website first.
 2. Call `desk_overview` for what is planned already and `desk_questions` for what buyers ask and which posts did better than usual. If the time of a draft has passed, ask first whether it was posted. Don't plan the same subject twice in one week.
 3. Choose the posts. Without other wishes, plan five for the next seven days on the channels in the profile. A calendar that a busy owner keeps up beats a full one.
    - Three or more answer a question that buyers ask. Start with the questions that have no post.

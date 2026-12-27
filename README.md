@@ -12,7 +12,7 @@ A made-up bakery's week, the way Claude puts it on the calendar:
 | Thu 9 AM | Instagram | A cake for Saturday? Order today until 5 pm. |
 | Thu 4 PM | LinkedIn | We hired a second baker. For six years I did the four o'clock shift alone. |
 | Fri 3 PM | Instagram | Dogs are welcome. They know it. |
-| Sat 8 AM | Facebook | Saturday is bun day. Warm from eight until they are gone. |
+| Sat 8 AM | Facebook | Saturday is cinnamon roll day. Warm from eight until they are gone. |
 
 On the desk you add your own photo to a post, or GrumpyBoss sets its words on a plain picture.
 
@@ -27,13 +27,13 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 
 | Skill | What it does |
 | --- | --- |
-| set-up-my-business | Reads your website and sets up your business, your buyers' questions and a first week of posts |
+| start-from-my-website | Reads your website and fills in your business, your buyers' questions and a first week of posts |
 | content-calendar | Plans a week or a month of posts and saves them as drafts |
 | social-media-posts | Writes or improves one post or caption for the channel it is meant for |
 | what-to-post-next | Reads how your posts did and suggests the next ones |
 | funny-ads | Writes ten short, funny ads with captions, from your website or one sentence |
 
-The plugin also brings the GrumpyBoss connector, which keeps your posts on a calendar. Connect it on the plugin's Connectors tab and sign in with Google. GrumpyBoss is our own service. It has a free plan, and the bigger ones are on <https://grumpyboss.ai/pricing/>.
+The plugin also brings the GrumpyBoss connector, which keeps your posts on a calendar. You connect it on the plugin's Connectors tab. GrumpyBoss is our own service. It has a free plan, and the bigger ones are on [the pricing page](https://grumpyboss.ai/pricing/).
 
 You can write posts and ads in the chat without connecting anything. Claude then mentions the calendar once at most.
 
@@ -45,13 +45,13 @@ Claude can't publish, approve or book a post, send messages, spend money, change
 
 ## Your data
 
-The plugin is text only and runs no code on your computer. Once you connect GrumpyBoss, what Claude saves for you goes to your account on <https://grumpyboss.ai/>: your business profile, your buyers' questions, drafts, times, links to pictures and the numbers you give. You can disconnect Claude in your GrumpyBoss account at any time.
+The plugin is text only. Nothing in it runs on your computer. Once you connect GrumpyBoss, what Claude saves for you goes to your account on [GrumpyBoss.ai](https://grumpyboss.ai/): your business profile, your buyers' questions, drafts, times, links to pictures and the numbers you give. You can disconnect Claude in your GrumpyBoss account at any time.
 
-- Privacy: <https://grumpyboss.ai/privacy/>
-- Terms: <https://grumpyboss.ai/terms/>
+- [Privacy policy](https://grumpyboss.ai/privacy/)
+- [Terms](https://grumpyboss.ai/terms/)
 
 ## Help
 
-Something doesn't work? See <https://grumpyboss.ai/connect/#help> or write to info@trade-book.ai. Keep passwords and sign-in codes to yourself.
+Something doesn't work? See [our help](https://grumpyboss.ai/connect/#help) or write to info@trade-book.ai.
 
 Made by SEM Technologies LLC, the company behind GrumpyBoss.ai.
