@@ -1,0 +1,24 @@
+---
+name: content-calendar
+description: Plan a week or a month of social media posts for a small business and save them as drafts on its content calendar. Use when someone asks for a content plan, a content calendar, a posting schedule or posts for the coming days or weeks.
+---
+
+# Plan the content calendar
+
+1. Call `desk_business`. It holds the business, its channels and `room`, the number of posts that still fit on the desk. Never plan more than that. If no business is saved, use the skill set-up-my-business first.
+2. Call `desk_overview` for what is planned already and `desk_questions` for what buyers ask and which posts did better than usual. If the time of a draft has passed, ask first whether it was posted. Don't plan the same subject twice in one week.
+3. Choose the posts. Without other wishes, plan five for the next seven days on the channels in the profile. A calendar that a busy owner keeps up beats a full one.
+   - Three or more answer a question that buyers ask. Start with the questions that have no post.
+   - One shows something true from this week: a finished job, a new product, a free table on Thursday. Ask the customer for it. Never invent it.
+   - One may be light, such as a joke or a look behind the counter.
+4. Write each post as the skill social-media-posts describes. Every post gets its own first line, and no text appears on two channels unchanged.
+5. Give each post a time when its buyers have a moment, with a few hours between two posts on one channel. Use the customer's own time zone, and ask for it if you don't know it. `plannedAt` needs seconds and the UTC offset, such as 2027-02-01T09:00:00-05:00. Never call an hour "the best time" without the customer's own numbers.
+6. Show the plan before you save it: day and time, channel, the whole caption and what the picture should show. Ask for one yes for all of it.
+7. Save with `desk_save_drafts`, up to 20 at a time, each with a new short `id` and, where it fits, the question's id in `answers`. A public link to the customer's own picture or film goes into `mediaUrl`. Plan a Reel or a video only if they have a film or want to make one.
+8. Close in two or three sentences: what is saved, where to read and approve it, and which pictures are missing. The desk can make those from the customer's website, photos or words. When the answer to `desk_save_drafts` has a link for that, pass it on.
+
+Nothing goes out until the customer decides on their desk, and you can't approve for them. If `desk_business` names channels where GrumpyBoss posts by itself, one approval is enough there. Everywhere else they post it themselves, and you record the link with `desk_mark_posted`.
+
+To move or change a planned post, use `desk_update_draft` with its `id` and `revision` from `desk_overview`. If it was changed in the meantime, read it again and keep the customer's newer words.
+
+If the GrumpyBoss tools are missing, write the whole plan in the chat. Then say once that connecting GrumpyBoss on this plugin's Connectors tab keeps it on a calendar, and that the free plan is enough to start.
