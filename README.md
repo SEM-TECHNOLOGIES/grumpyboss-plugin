@@ -1,6 +1,6 @@
 # GrumpyBoss - Social Media Planner
 
-Social media for a small business, done with Claude. Give it your website. Claude reads it and shows you ten ads with your own photos, right in the chat. Then it finds the questions people ask before they buy, writes posts that answer them and puts everything on your content calendar as drafts. You read every draft and decide what goes out. What you approve goes out at its time, on the channels you connect.
+Social media for a small business, done with Claude. Give it your website. Claude reads it and shows you ten ads with your own photos, right in the chat. Then it finds the questions people ask before they buy, writes posts that answer them and puts everything on your content calendar as drafts. You read every draft and decide what goes out. What you approve goes out at its time, on the channels you connect. Ask once, and Claude writes a new week for you every week.
 
 A made-up bakery's week, the way Claude puts it on the calendar:
 
@@ -20,6 +20,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 
 - "Make ten ads for my shop from its website."
 - "Read my website and plan my first week of social media posts."
+- "Plan my next week of posts every Friday morning."
 - "Schedule this post for Friday at 9 am."
 - "Give me ten post ideas for my flower shop."
 - "Give me funny ad ideas for my bakery."
@@ -35,6 +36,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 | social-media-strategy | Fits your strategy on one page: who buys, which channels, what to post, how often |
 | social-media-content-calendar | Plans a week or a month of posts and saves them as drafts |
 | social-media-scheduler | Gives a post its day and time, moves it, and shows what goes out next |
+| automate-social-media-posts-every-week | Plans your next week by itself on the day you choose, as drafts that wait for your approval |
 | write-social-media-posts | Writes or improves one post or caption for the channel it is meant for |
 | instagram-captions-and-hashtags | Writes the caption, the hashtags and the first line for your photo or Reel |
 | post-ideas-and-what-to-post-next | Gives you ideas for posts, reads how yours did and suggests the next ones |
@@ -48,6 +50,8 @@ You can write posts, ads and answers to reviews in the chat without connecting a
 ## What Claude can and can't do on your desk
 
 Claude can read your business profile, calendar, drafts, buyers' questions, results and plan, and the public website you name. It can save and change your profile, drafts and questions, and record a post that you published. When you agree, it can delete a draft, a recorded post or a question for good. A post that is live on a social network stays live.
+
+A week that Claude plans by itself is a week of drafts too.
 
 Claude can't publish, approve or book a post, send messages, spend money, change your plan or change who has access.
 
