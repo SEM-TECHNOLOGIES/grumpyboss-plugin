@@ -23,6 +23,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 - "Plan my next week of posts every Friday morning."
 - "Schedule this post for Friday at 9 am."
 - "Put these five posts on my calendar, one a day from Monday."
+- "Put this photo on my Instagram tomorrow at noon."
 - "Give me ten post ideas for my flower shop."
 - "Give me funny ad ideas for my bakery."
 - "Make this caption shorter and clearer for Instagram."
@@ -37,6 +38,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 | social-media-strategy | Fits your strategy on one page: who buys, which channels, what to post, how often |
 | social-media-content-calendar | Plans a week or a month of posts and saves them as drafts |
 | social-media-scheduler | Gives your posts their day and time, also those you wrote before, moves them, and shows what goes out next |
+| post-to-instagram-and-schedule-instagram-posts | Gets a post, carousel, Reel or Story onto Instagram after your approval, and finds out why one did not go out |
 | automate-social-media-posts-every-week | Plans your next week by itself on the day you choose, as drafts that wait for your approval |
 | write-social-media-posts | Writes or improves one post or caption for the channel it is meant for |
 | instagram-captions-and-hashtags | Writes the caption, the hashtags and the first line for your photo or Reel |
