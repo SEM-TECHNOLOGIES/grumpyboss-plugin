@@ -26,6 +26,6 @@ The customer may not be there to answer, so don't stop for a question. Save priv
 5. Save them with `desk_save_drafts`, each with a time in the customer's own time zone and, where it fits, the question's id in `answers`.
 6. End with a short message: what people liked, how many drafts wait for approval and the link to read them. Ask for one true thing from their week that would make a good post.
 
-If there is no `room` left, save nothing. Say so, and offer to remove old posts that are out. Use `desk_delete_draft` for that only after their yes.
+If there is no `room` left, save nothing. Say so, and offer to take off drafts that they no longer need. Use `desk_delete_draft` for that only after their yes.
 
 If the GrumpyBoss tools are missing, write the week in the chat. Then say once that connecting GrumpyBoss on this plugin's Connectors tab keeps it on a calendar, and that the free plan is enough to start.
