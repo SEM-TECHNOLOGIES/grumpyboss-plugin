@@ -1,6 +1,6 @@
 ---
 name: social-media-scheduler
-description: Schedule social media posts for a small business, move or cancel them, and show what goes out next. Use when someone wants a post to go out on a certain day and time, wants to change or take back a planned post, or asks what is planned and what still waits for their approval.
+description: Schedule social media posts for a small business, move or cancel them, and show what goes out next. Use when someone wants a post to go out on a certain day and time, has finished posts for the calendar, wants to change or take back a planned post, or asks what is planned and what still waits for their approval.
 ---
 
 # Schedule the posts
@@ -10,6 +10,7 @@ A post goes out by itself when its channel is connected and it has a time, the c
 Call `desk_business` first. It says on which channels GrumpyBoss posts by itself and whether each one is connected. Then call `desk_overview` for what is planned already.
 
 - **A new post.** Take the customer's text as it is, or write it as the skill write-social-media-posts describes. Ask once for what is missing: the channel, the day, the time. Say the day and time back in words, such as "Friday 5 March, 9 am", so that "next Friday" means the same to both of you. Then save it with `desk_save_drafts`. `plannedAt` takes the customer's own time zone, with seconds and the UTC offset, such as 2027-03-05T09:00:00-05:00. That saves a draft. Say that it goes out at its time once they approve it on the desk, and pass on the link from the answer. Call it scheduled only when `desk_overview` says booked.
+- **Posts that are written already.** A list or a whole week from this chat, a file or another app. Take the words as they are and save one draft for each post and channel, up to 20 at a time. Show the day, the time and the channel of all of them first and ask for one yes. If no business is saved yet, save the posts all the same and ask for the website afterwards.
 - **Right now.** You can't post it. Save it without a time and pass on the link. In the window that opens the customer ticks only this post and presses "Approve and post now".
 - **The same every week.** The desk doesn't repeat a post. Save one draft for each week, a month ahead at most, each with a first line of its own. For a new plan every week, use the skill automate-social-media-posts-every-week.
 - **One post on several channels.** Save one draft for each channel, each with its own first line and a few hours between them.
