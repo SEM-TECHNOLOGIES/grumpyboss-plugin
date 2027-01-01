@@ -23,7 +23,7 @@ On the desk you add your own photo to a post, or GrumpyBoss sets its words on a 
 - "Plan my next week of posts every Friday morning."
 - "Schedule this post for Friday at 9 am."
 - "Put these five posts on my calendar, one a day from Monday."
-- "Put this photo on my Instagram tomorrow at noon."
+- "Post this to Instagram tomorrow at noon."
 - "Give me ten post ideas for my flower shop."
 - "Give me funny ad ideas for my bakery."
 - "Make this caption shorter and clearer for Instagram."

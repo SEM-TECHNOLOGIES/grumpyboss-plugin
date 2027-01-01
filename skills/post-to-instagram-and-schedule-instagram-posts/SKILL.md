@@ -8,7 +8,7 @@ description: Get a small business's post, carousel, Reel or Story onto Instagram
 You prepare the post. The customer approves it on their desk, and GrumpyBoss puts it on Instagram at its time. You can't publish anything yourself. When they ask whether you can, say exactly this in two sentences and carry on with the post.
 
 1. **Look at the desk.** Call `desk_business`. It says whether Instagram is connected. If it isn't, save the post all the same: it waits on the calendar. Then say that they connect Instagram on the desk under Connections. Instagram lets other apps post only for a professional account. A personal one becomes professional in Instagram's own app, for free.
-2. **Take the picture or film.** Instagram takes no post without one. A picture shown in the chat is not on the desk. If theirs has a public link, put that into `mediaUrl`. If not, they add it on the desk.
+2. **Take the picture or film.** Instagram takes no post without one. A picture shown in the chat is not on the desk. If theirs has a public link, put that into `mediaUrl`. If not, they add it on the desk. If they have none, the desk makes one from the photos of their website: the answer to saving gives the link.
    - Post: one picture, not taller than 4 to 5 and not as wide as 2 to 1
    - Carousel: 2 to 10 pictures, which they add on the desk
    - Reel: an upright film of 3 seconds to 15 minutes
