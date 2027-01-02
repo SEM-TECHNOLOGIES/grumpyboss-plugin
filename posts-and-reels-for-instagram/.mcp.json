@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "grumpyboss": {
+      "type": "http",
+      "url": "https://grumpyboss.ai/mcp"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "grumpyboss-real-estate-social-media",
+  "displayName": "Real Estate Social Media Marketing by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Real estate social media for a broker or a small business that sells homes and wants more than another sold sign. Claude reads your website and shows you ten ads with your own photos. It writes real estate social media posts for Instagram, Facebook and LinkedIn, turns one home into five real estate listing posts, from the first look to the open house, and gives you real estate marketing ideas for your part of town. Everything is a draft on your calendar until you approve it.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "real estate social media",
+    "real estate social media posts",
+    "real estate marketing",
+    "real estate marketing ideas",
+    "real estate listing",
+    "listing posts",
+    "open house",
+    "broker",
+    "property",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "small business marketing"
+  ]
+}

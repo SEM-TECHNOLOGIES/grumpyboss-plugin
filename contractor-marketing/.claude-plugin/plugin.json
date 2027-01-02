@@ -1,0 +1,33 @@
+{
+  "name": "grumpyboss-contractor-marketing",
+  "displayName": "Contractor Marketing and Social Media by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Contractor marketing for a small business that would rather be on the job: plumber, electrician, painter, roofer, builder, landscaper, cleaner and other home services. Claude reads your website and shows you ten ads with your own photos. It turns a finished job into a before and after post, writes contractor social media posts for Facebook and Instagram, and gives you contractor marketing ideas for the quiet months. Everything is a draft on your calendar until you approve it.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "contractor marketing",
+    "contractor marketing ideas",
+    "contractor social media",
+    "contractor social media posts",
+    "home services",
+    "plumber",
+    "electrician",
+    "painter",
+    "roofer",
+    "builder",
+    "landscaper",
+    "cleaning business",
+    "before and after",
+    "facebook",
+    "instagram",
+    "small business marketing"
+  ]
+}

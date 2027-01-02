@@ -1,0 +1,29 @@
+{
+  "name": "grumpyboss-ad-maker",
+  "displayName": "Ad Maker for Small Business Advertising by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Ad maker for small business marketing and advertising. Make ads from your website, ten at a time, each with a line for the picture, a caption and one of your own photos, for Facebook, Instagram and other social media. Claude also writes ad copy and headlines for a search ad or a flyer, gives you ad ideas and plans holiday ads and sale ads. GrumpyBoss puts them on your calendar and, once you approve them, on your own pages. It doesn't buy ads and never spends your money.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "ad maker",
+    "make ads",
+    "ads from your website",
+    "ad ideas",
+    "ad copy",
+    "headlines",
+    "holiday ads",
+    "sale ads",
+    "funny ads",
+    "search ad",
+    "flyer",
+    "small business marketing"
+  ]
+}

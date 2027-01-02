@@ -1,0 +1,28 @@
+{
+  "name": "grumpyboss-posts-and-reels-for-instagram",
+  "displayName": "Social Media Posts and Reels for Instagram by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Posts and Reels for Instagram, made for small businesses that do their social media marketing themselves. Claude reads your website, shows you ten ads with your own photos and gives you Instagram post ideas. It writes a week of Instagram posts with captions and hashtags, Instagram Reels ideas with a short script for your phone, Instagram Stories and carousels. You decide what goes out, and GrumpyBoss publishes what you approve. It is our own product and not a part of Instagram.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "instagram posts",
+    "instagram post ideas",
+    "instagram reels",
+    "reels ideas",
+    "reel script",
+    "instagram stories",
+    "instagram carousel",
+    "instagram captions",
+    "hashtags",
+    "content calendar",
+    "small business marketing"
+  ]
+}

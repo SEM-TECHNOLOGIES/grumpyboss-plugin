@@ -1,0 +1,31 @@
+{
+  "name": "grumpyboss-salon-marketing",
+  "displayName": "Salon Marketing and Social Media by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Salon marketing for a small business with a chair and a mirror: a hair salon, beauty salon, nail salon, barber shop or spa. Claude reads your website and shows you ten ads with your own photos. It gives you salon marketing ideas for new clients and for quiet days, writes salon social media posts and captions for Instagram and Facebook, and helps you fill empty salon appointments. Everything waits on your calendar as a draft. You decide what goes out, and GrumpyBoss publishes what you approve.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "salon marketing",
+    "salon marketing ideas",
+    "salon social media",
+    "salon social media posts",
+    "hair salon",
+    "beauty salon",
+    "nail salon",
+    "barber shop",
+    "spa",
+    "empty salon appointments",
+    "before and after",
+    "instagram",
+    "facebook",
+    "small business marketing"
+  ]
+}

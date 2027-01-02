@@ -1,0 +1,29 @@
+{
+  "name": "grumpyboss-content-calendar",
+  "displayName": "Social Media Content Calendar for Small Business by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Content calendar and content planner for the social media marketing of a small business that has better things to do. Claude reads your website, asks what should be different at the end of the month and makes a monthly content calendar: a subject for each week, the posts for Instagram, Facebook, LinkedIn and other channels, and the photos to take. It adds the holidays that matter for you and turns one idea into a week of content. You approve each draft, and GrumpyBoss publishes it.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "content calendar",
+    "monthly content calendar",
+    "holiday content calendar",
+    "content plan",
+    "social media calendar",
+    "content ideas",
+    "posting schedule",
+    "reuse content",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "small business marketing"
+  ]
+}

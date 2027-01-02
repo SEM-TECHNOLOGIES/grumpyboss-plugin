@@ -1,0 +1,31 @@
+{
+  "name": "grumpyboss-small-business-marketing",
+  "displayName": "Small Business Marketing and Social Media by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Small business marketing and advertising for owners who do it themselves, between two customers. Claude reads your website and shows you ten ads with your own photos. It writes a small business marketing plan that fits on one page, gives you marketing ideas, and helps you get more customers in a slow week. Social media posts for Instagram, Facebook and other channels wait on your content calendar as drafts. You decide what goes out, and GrumpyBoss publishes what you approve.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "small business marketing",
+    "small business marketing plan",
+    "small business marketing ideas",
+    "marketing plan",
+    "marketing ideas",
+    "get more customers",
+    "local business",
+    "small business",
+    "shop",
+    "self-employed",
+    "content calendar",
+    "social media",
+    "instagram",
+    "facebook"
+  ]
+}

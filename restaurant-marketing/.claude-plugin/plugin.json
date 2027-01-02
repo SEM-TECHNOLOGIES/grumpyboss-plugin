@@ -1,0 +1,31 @@
+{
+  "name": "grumpyboss-restaurant-marketing",
+  "displayName": "Restaurant Marketing and Social Media by GrumpyBoss",
+  "version": "1.0.0",
+  "description": "Restaurant marketing, cafe marketing and bakery marketing for small business owners who stand in the kitchen. Claude reads your website and shows you ten ads with your own photos. It asks which tables you would like to fill and gives you restaurant marketing ideas for those. It writes restaurant social media posts for Instagram and Facebook, puts them on your calendar as drafts and writes answers to your guests' Google reviews. You decide what goes out, and GrumpyBoss publishes what you approve.",
+  "author": {
+    "name": "SEM Technologies LLC",
+    "url": "https://grumpyboss.ai/"
+  },
+  "homepage": "https://grumpyboss.ai/connect/",
+  "documentationUrl": "https://grumpyboss.ai/connect/",
+  "supportUrl": "https://grumpyboss.ai/connect/#help",
+  "privacyPolicyUrl": "https://grumpyboss.ai/privacy/",
+  "termsOfServiceUrl": "https://grumpyboss.ai/terms/",
+  "keywords": [
+    "restaurant marketing",
+    "restaurant marketing ideas",
+    "restaurant social media",
+    "restaurant social media posts",
+    "restaurant reviews",
+    "cafe marketing",
+    "bakery marketing",
+    "food truck",
+    "bar",
+    "menu post",
+    "google reviews",
+    "instagram",
+    "facebook",
+    "small business marketing"
+  ]
+}
